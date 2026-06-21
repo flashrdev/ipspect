@@ -1,0 +1,15 @@
+[project]
+name = "ipspect"
+version = "0.1.0"
+description = "Multi-source IP intelligence CLI: geolocation, ASN, RDAP, and threat detection in one powerful replacement for whois"
+authors = [
+    {name = "flashrdev", email = "flashrdev@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+license = {text = "BSD-3 Clause"}
+
+dependencies = []
+
+[project.scripts]
+ipspect = "src.ipspect:main"

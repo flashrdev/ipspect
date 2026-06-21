@@ -1,0 +1,1 @@
+ipspec is a multi-source IP intelligence CLI: geolocation, ASN, RDAP, and threat detection in one powerful replacement for whois.
